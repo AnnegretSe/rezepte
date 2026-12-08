@@ -1,4 +1,4 @@
-# Fisch Styr Fry mit Reis Gemüse
+# Fisch Stir Fry mit Reis Gemüse
 (2 Personen)
 
 ### Zutaten
@@ -11,6 +11,7 @@
 - [ ] 25ml Sojasoße
 - [ ] 10ml Sesamöl
 - [ ] 1 TL Stärke
+- [ ] 1 TL Gemüsebrühe
 - [ ] 1 TL Honig
 - [ ] Salz, Pfeffer
 

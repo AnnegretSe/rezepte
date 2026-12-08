@@ -1,4 +1,4 @@
-# Erbsen Zucchini Quiche
+# Erbsen Carbonara
 
 ### Zutaten
 (2 Personen)
@@ -6,7 +6,7 @@
 - [ ] 1 kleine Zwiebel
 - [ ] 3 Stiele Minze
 - [ ] 50ml Milch
-- [ ] 150ml Shlagsahne
+- [ ] 150ml Schlagsahne
 - [ ] 2 Eier
 - [ ] 180g Nudeln
 - [ ] 250g TK Erbsen

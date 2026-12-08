@@ -1,6 +1,6 @@
-#   Brokkoli-Nudel-Auflauf
+# Brokkoli-Nudel-Auflauf
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 500g Brokkoli
 -   [ ] 200g Tomaten
@@ -12,7 +12,7 @@
 -   [ ] Pfeffer
 -   [ ] frisch geriebene Muskatnuss
 
-###   Anleitung
+### Anleitung
 
 1. Backofen auf 180 Grad vorheizen. Brokkoli putzen, den Strunk abschneiden. Brokkoli und Tomaten in Scheiben schneiden.
 

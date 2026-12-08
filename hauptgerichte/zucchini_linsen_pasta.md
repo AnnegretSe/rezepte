@@ -1,6 +1,6 @@
-#   Zucchini-Linsen-Pasta
+# Zucchini-Linsen-Pasta
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 150g Spaghetti 
 -   [ ] 150g Linsen
@@ -11,7 +11,7 @@
 -   [ ] 50ml Schlagsahne
 -   [ ] 30g geriebener Parmesan
 
-###   Anleitung
+### Anleitung
 
 1. Spaghetti in reichlich kochendem Salzwasser nach Packungsanweisung garen. Die Linsen 8 Minuten mitgaren.
 

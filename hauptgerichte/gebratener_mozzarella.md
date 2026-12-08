@@ -1,6 +1,6 @@
-#   Gebratener Mozzarella
+# Gebratener Mozzarella
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 250g Heidelbeeren
 -   [ ] 50g Zucker
@@ -15,7 +15,7 @@
 -   [ ] 80g Panko-Brösel
 -   [ ] 6 EL neutrales Öl
 
-###   Anleitung
+### Anleitung
 
 1. Heidelbeeren verlesen, waschen und abtropfen lassen. Zucker in einem Topf hellbraun karamellisieren. Vorsichtig mit Johannisbeernektar ablöschen und bei mittlerer Hitze kochen, bis sich der Zucker gelöst hat. Thymian und die Hälfte der Beeren zugeben und ca. 5 Minuten kochen. 1 Prise Salz und Zitronensaft zugeben. Stärke mit wenig kaltem Wasser verrühren, untere Rühren in das Heidelbeerkompott gießen und 1 Minute aufkochen. Restliche Beeren zugeben, ca. 2 Minuten kochen. Abkühlen lassen.
 

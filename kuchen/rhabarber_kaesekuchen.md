@@ -1,6 +1,6 @@
-# Rhababer-Käsekuchen
+# Rhabarber-Käsekuchen
 
-![Rhababer Käsekuchen](media/rhababer_kaesekuchen.jpg)
+![Rhabarber Käsekuchen](media/rhabarber_kaesekuchen.jpg)
 
 ### Zutaten
 

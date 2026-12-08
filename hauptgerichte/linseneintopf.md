@@ -1,6 +1,6 @@
-#   Linseneintopf
+# Linseneintopf
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 1 Bund Suppengrün
 -   [ ] 4 Zwiebeln
@@ -20,7 +20,7 @@
 -   [ ] 3 EL Zitronensaft
 -   [ ] 4 Eier
 
-###   Anleitung
+### Anleitung
 
 1. Suppengrün putzen und grob würfeln, mit gepellten Zwiebeln und Knoblauch in einer Küchenmaschine auf Intervallstufe klein hacken.
 

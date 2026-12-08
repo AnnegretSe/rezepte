@@ -1,7 +1,7 @@
-#   Griechischer Orzo Salat
+# Griechischer Orzo Salat
 (2 Personen)
 
-###   Zutaten
+### Zutaten
 
 - [ ] 180g Orzo Nudeln
 - [ ] 100g Hirtenkäse
@@ -16,7 +16,7 @@
 - [ ] 1 TL Essig
 - [ ] Oregano, Salz, Pfeffer, Kräuter
 
-###   Anleitung
+### Anleitung
 Den Ofen auf 200 Grad aufwärmen. Inzwischen 400ml Wasser mit etwas Gemüsebrühe aufkochen lassen.
 Die Orzo Nudeln ins Wasser geben und ca. 10-12min köcheln lassen. Zwischendrin immer mal wieder umrühren.
 Gurke halbieren und fruchtfleisch ausschaben, die Gurke in Halbmonde schneiden. Tomate halbieren und in Scheiben schneiden.

@@ -1,4 +1,4 @@
-# Süskartoffel Kokos Eintopf
+# Süßkartoffel Kokos Eintopf
 
 ### Zutaten
 (ca. 2 Personen)

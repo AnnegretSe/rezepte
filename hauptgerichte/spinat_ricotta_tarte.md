@@ -1,6 +1,6 @@
-#   Spinat-Ricotta-Tarte
+# Spinat-Ricotta-Tarte
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 500g TK-Blattspinat (aufgetaut)
 -   [ ] 1 Knoblauchzehe
@@ -12,7 +12,7 @@
 -   [ ] Muskatnuss
 -   [ ] 100g Kirschtomaten
 
-###   Anleitung
+### Anleitung
 
 1. Spinat ausdrücken. Knoblauch fein hacken. Beides in einem Topf mit der Butter andünsten. Mit Salz und Pfeffer und Chilliflocken würzen, in eine Schüssel geben und etwas abkühlen lassen.
 

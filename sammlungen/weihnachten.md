@@ -7,6 +7,6 @@
 - [Hildabretle / Terassen / Linzer](../kekse/hildabretle.md)
 - [Schokobrot](../kekse/schokobrot.md)
 - [Spritzgebäck](../kekse/spritzgebaeck.md)
-- [Eierlikörspritzgebäck](../kekse/eierlikoersptizgebaeck.md)
-- [Nussplätzchen (Kleiebretle)](../kekse/nussplätzchen.md)
+- [Eierlikörspritzgebäck](../kekse/eierlikoerspritzgebaeck.md)
+- [Nussplätzchen (Kleiebretle)](../kekse/nussplaetzchen.md)
 - [Nussecken](../kekse/nussecken.md)

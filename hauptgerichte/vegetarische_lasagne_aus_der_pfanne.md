@@ -1,6 +1,6 @@
-#   Vegetarische Lasagne aus der Pfanne
+# Vegetarische Lasagne aus der Pfanne
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 1 Bund Suppengrün
 -   [ ] 1 Zwiebel
@@ -14,7 +14,7 @@
 -   [ ] 9 Lasagne Platten
 -   [ ] 200g Crème fraîche
 
-###   Anleitung
+### Anleitung
 
 1. Suppengrün putzen, in grobe Stücke schneiden. Zwiebel grob würfeln. Alles in 2-3 Portionen fein zerkleinern. Olivenöl in einer Pfanne (28cm) erhitzen, Gemüse-Zwiebel-Mischung darin andünsten. Mit Salz, Pfeffer, etwas Zucker und Paprikapulver würzen. Tomatenmark kurz mit anrösten. Stückige Tomaten, Oregano und 100ml Wasser zugeben, aufkochen und offen bei mittlerer Hitze 10 Minuten köcheln lassen. Parmesan fein reiben.
 

@@ -1,7 +1,7 @@
 # Rezept Übersicht
 
 - [Bueno Torte](bueno_torte.md)
-- [Rhababer Käsekuchen](rhababer-kaesekuchen.md)
+- [Rhabarber Käsekuchen](rhabarber_kaesekuchen.md)
 - [Schokokuchen](schokokuchen.md)
 - [Schokokuchen ohne Mehl](schokokuchen_ohne_mehl.md)
 - [Biskuitboden](biskuitboden.md)

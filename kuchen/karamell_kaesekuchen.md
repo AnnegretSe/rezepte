@@ -1,6 +1,6 @@
-#   Karamell-Käsekuchen
+# Karamell-Käsekuchen
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 1 Vanilleschote
 -   [ ] 300g Mehl
@@ -15,7 +15,7 @@
 -   [ ] 30g Speisestärke
 -   [ ] 125ml Karamellsauce
 
-###   Anleitung
+### Anleitung
 
 1. Vanilleschote längs halbieren und das Mark hinauskratzen. Vanillemark, 200g Mehl, 100g Zucker und 1 Prise Salz in einer Schüssel mischen, Butter in kleinen Stücken und 2 EL eiskaltes Wasser zugeben und alles mit den Knethaken des Handrührers zu Streuseln kneten. 30 Minuten kalt stellen.
 

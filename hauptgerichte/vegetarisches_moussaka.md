@@ -1,6 +1,6 @@
-#  Vegetarisches Moussaka
+# Vegetarisches Moussaka
 
-###   Zutaten (für 4 Personen)
+### Zutaten (für 4 Personen)
 
 -   [ ] 1 große Zwiebel
 -   [ ] 2 Zehen Knoblauch
@@ -17,7 +17,7 @@
 -   [ ] 200g fettarmer Frischkäse
 -   [ ] 50g Parmesan
 
-###   Anleitung
+### Anleitung
 1. Den Backofen auf 220 Grad vorheizen.
 Die Zwiebel schälen und hacken. Den Knoblauch abziehen und durchpressen oder sehr fein würfeln. Die Paprikaschote waschen, putzen, sorgfältig entkernen und klein würfeln.
 

@@ -1,6 +1,6 @@
-#   Pflaumenmus-Buchteln
+# Pflaumenmus-Buchteln
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 20g frische Hefe
 -   [ ] 250ml lauwarme Milch
@@ -12,7 +12,7 @@
 -   [ ] 1 TL Zimtpulver
 -   [ ] 12 gehäufte TL Pflaumenmus
 
-###   Anleitung
+### Anleitung
 
 1. Hefe zerkrümeln, mit 100ml lauwarmer Milch und 60g Zucker verrühren. Mehl in eine Schüssel geben, Hefemischung, Salz, Ei und restliche Milch zugeben und mit den Knethaken des Handrührers 2 Minuten verkneten. 80g Butter zugeben und weitere 2 Minuten verkneten. Teig abgedeckt 40 Minuten an einem warmen Ort (z.B im Ofen 30 Grad) gehen lassen.
 

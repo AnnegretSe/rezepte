@@ -1,6 +1,6 @@
-#   Krautschnecken
+# Krautschnecken
 
-###   Zutaten
+### Zutaten
 
 -   [ ] 150g Möhren
 -   [ ] 1/2 Bund Frühlingszwiebeln
@@ -14,7 +14,7 @@
 -   [ ] 6 Stiele Petersilie
 -   [ ] 2 EL Weißweinessig
 
-###   Anleitung
+### Anleitung
 
 1. Möhren schälen und raspeln. Frühlingszwiebeln putzen, in dünne Ringe schneiden. Ofen auf 210 Grad (Umluft 190 Grad) vorheizen. Eine Auflaufform mit 1 EL Olivenöl ausfetten.
 

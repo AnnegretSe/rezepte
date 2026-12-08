@@ -1,4 +1,4 @@
-# Süskartoffeln mit Arhornsyrup und Pinienkerne/Walnüsse
+# Süßkartoffeln mit Ahornsirup und Pinienkerne/Walnüsse
 
 ### Zutaten
 (ca. 2 Personen)
@@ -23,7 +23,7 @@ Butter warm machen und zerlaufen lassen
 Süskartoffln in auflaufform legen (nur 1ne schicht), so das die scheiben oben sind
 Mit Öl, zerlaufener Butter und Salz Pfeffer würzen so das die scheiben bedeckt sind
 Für 20 minuten in den Ofen
-Süskartoffeln wenden und mit Öl Buttter mischung bestreichen
+Süßkartoffeln wenden und mit Öl Buttter mischung bestreichen
 nochmal 15 Minuten in den Ofen
 Wieder wenden und mit Öl Butter einstreichen
 Gemüsebrühe dazufügen und gehacken knoblauch mit rein, wenn gewünscht auch chilli, die Süsskartoffeln sollten nicht bedeckt sein aber ca 1-2mm herausragen aus dem sud.

@@ -1,6 +1,6 @@
-#  Schwarzwälder Käsekuchen
+# Schwarzwälder Käsekuchen
 
-###  Zutaten
+### Zutaten
 
 -  [ ]   60g Butter
 -  [ ]   100g Schoko-Cookies
@@ -14,7 +14,7 @@
 -  [ ]   100ml Schlagsahne
 
 
-###  Anleitung
+### Anleitung
 
 1. Butter in einem Topf bei milder Hitze zerlassen. Cookies in einen Gefrierbeutel geben und mithilfe eines Rollholzes fein zerbröseln. Brösel und Butter in einer Schüssel mischen, in eine Springform (26cm) geben und als Boden festdrücken. Kalt stellen.
 

@@ -1,4 +1,3 @@
-
 # 3 Minuten Brot
 
 ![§ Minuten Brot](media/3-minuten-brot.jpg)

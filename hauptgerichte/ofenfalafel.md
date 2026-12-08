@@ -1,4 +1,4 @@
-# Ofen Falaffel
+# Ofen Falafel
 
 ### Zutaten
 (ca. 4 Personen)
